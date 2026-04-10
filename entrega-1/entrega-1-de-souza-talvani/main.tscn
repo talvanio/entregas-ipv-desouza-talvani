@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://wbesp4ye5f7e"]
+
+[ext_resource type="Texture2D" uid="uid://bomkvgmgmqdau" path="res://resources/background.png" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://p3hie054mlu" path="res://entities/player.tscn" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://b2rosyhibedph" path="res://resources/floor.png" id="3_1bvp3"]
+
+[node name="Main" type="Node" unique_id=1229386243]
+
+[node name="Fondo" type="TextureRect" parent="." unique_id=567212235]
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("1_h2yge")
+
+[node name="Player" parent="." unique_id=1166442697 instance=ExtResource("1_ig7tw")]
+position = Vector2(563, 352)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1626671323]
+position = Vector2(572.99994, 515.5)
+scale = Vector2(17.696968, 3.9848485)
+texture = ExtResource("3_1bvp3")
