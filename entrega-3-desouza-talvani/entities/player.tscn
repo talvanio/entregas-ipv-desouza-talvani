@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://p3hie054mlu"]
+
+[ext_resource type="Texture2D" uid="uid://xsisb8nby3dg" path="res://resources/player.png" id="1_merdl"]
+[ext_resource type="Script" uid="uid://clgwhdquofijw" path="res://entities/player.gd" id="2_b0kkn"]
+[ext_resource type="Texture2D" uid="uid://dku1xkksybaxy" path="res://assets/textures/cannon.png" id="3_e4p34"]
+
+[node name="Player" type="Sprite2D" unique_id=1166442697]
+texture = ExtResource("1_merdl")
+script = ExtResource("2_b0kkn")
+
+[node name="Cannon" type="Sprite2D" parent="." unique_id=1934123048]
+texture = ExtResource("3_e4p34")
